@@ -1,0 +1,11 @@
+{
+  "name": "ESP32-CAM_Detection_FOMO_V12_inferencing",
+  "version": "1.0.0",
+  "build": {
+    "srcFilter": [
+      "+<*>",
+      "-<edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/fixed/*.S>",
+      "-<edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/float/*.S>"
+    ]
+  }
+}
