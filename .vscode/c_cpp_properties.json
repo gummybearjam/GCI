@@ -8,9 +8,13 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "/Users/jamiechiem/Documents/GCI/src",
-                "/Users/jamiechiem/Documents/GCI/.pio/libdeps/seeed_xiao_esp32s3/VL53L1X",
+                "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/include",
+                "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/src",
+                "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/lib/ESP32-CAM_Detection_FOMO_V12_inferencing/src",
+                "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/.pio/libdeps/seeed_xiao_esp32s3/VL53L1X",
                 "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
+                "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/lib/ESP32-CAM_Detection_FOMO_V12_inferencing/src/edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/include",
+                "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/lib/ESP32-CAM_Detection_FOMO_V12_inferencing/src/edge-impulse-sdk/porting/espressif/esp-dsp/modules/common/include",
                 "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                 "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/qio_opi/include",
                 "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/include/newlib/platform_include",
@@ -451,9 +455,13 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "/Users/jamiechiem/Documents/GCI/src",
-                    "/Users/jamiechiem/Documents/GCI/.pio/libdeps/seeed_xiao_esp32s3/VL53L1X",
+                    "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/include",
+                    "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/src",
+                    "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/lib/ESP32-CAM_Detection_FOMO_V12_inferencing/src",
+                    "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/.pio/libdeps/seeed_xiao_esp32s3/VL53L1X",
                     "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
+                    "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/lib/ESP32-CAM_Detection_FOMO_V12_inferencing/src/edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/include",
+                    "/Users/jamiechiem/Documents/PlatformIO/Projects/GCI/lib/ESP32-CAM_Detection_FOMO_V12_inferencing/src/edge-impulse-sdk/porting/espressif/esp-dsp/modules/common/include",
                     "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                     "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/qio_opi/include",
                     "/Users/jamiechiem/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/include/newlib/platform_include",
@@ -901,7 +909,7 @@
                 "ARDUINO_RUNNING_CORE=1",
                 "ARDUINO_EVENT_RUNNING_CORE=1",
                 "BOARD_HAS_PSRAM",
-                "CORE_DEBUG_LEVEL=3",
+                "EI_PORTING_ARDUINO=1",
                 "ARDUINO_ARCH_ESP32",
                 "F_CPU=240000000L",
                 "ARDUINO=10812",
@@ -954,6 +962,7 @@
             "compilerArgs": [
                 "-mlongcalls",
                 "-mdisable-hardware-atomics",
+                "-mfix-esp32-psram-cache-issue",
                 ""
             ]
         }
